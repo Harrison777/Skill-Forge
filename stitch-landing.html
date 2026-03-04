@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Skill Forge | Craft Your Success</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FF6A00",
+                        "forge-dark": "#C43C00",
+                        "background-light": "#F4F4F5",
+                        "background-dark": "#1A1A1F",
+                        "anvil-black": "#0F0F12",
+                    },
+                    fontFamily: {
+                        display: ["Exo 2", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                    backgroundImage: {
+                        'forge-gradient': 'linear-gradient(to right, #FF6A00, #C43C00)',
+                    }
+                },
+            },
+        };
+    </script>
+<style>
+        @keyframes ember-pulse {
+            0%, 100% { opacity: 0.4; filter: blur(40px); }
+            50% { opacity: 0.7; filter: blur(60px); }
+        }
+        .ember-glow {
+            animation: ember-pulse 4s ease-in-out infinite;
+        }
+        .hero-mask {
+            mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="font-body bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 selection:bg-primary selection:text-white">
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-anvil-black/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<img alt="Skill Forge Logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT2tuwrp7Q9VGZltU8uiwh--JqcmTFnvXu5V6cE2Ew7axtgeJDqQdr3H1t6iS3aQ-en2HHXbxF--KZKheIySyJko7xl06fBpQQEU9TikP5l_zvmUtGA8lVUpDZJvC9IsUhyQiwSdn7SiL8Wmyy0qAsgm8VcTXjNRry6VrlDypI8vM9pTxV4YiUIPqybjdIOlu0guB_YhxiHIF_0m5I4SyEuTHYjnIX1o2rtb0m0L8xgRjiDPC9wI0pzR6qKdYbmT1QZ0Rfpqsn-OM6"/>
+<span class="font-display font-extrabold text-2xl tracking-tighter uppercase text-slate-900 dark:text-white">
+                    Skill<span class="text-primary">Forge</span>
+</span>
+</div>
+<div class="hidden md:flex items-center gap-8 font-medium text-sm uppercase tracking-wider">
+<a class="hover:text-primary transition-colors" href="#">Courses</a>
+<a class="hover:text-primary transition-colors" href="#">Pathways</a>
+<a class="hover:text-primary transition-colors" href="#">Community</a>
+<a class="hover:text-primary transition-colors" href="#">Pricing</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-5 py-2 text-sm font-semibold hover:text-primary transition-colors">Login</button>
+<button class="bg-primary hover:bg-forge-dark text-white px-6 py-2.5 rounded font-bold text-sm transition-all shadow-lg shadow-primary/20">
+                    Get Started
+                </button>
+</div>
+</div>
+</nav>
+<main class="relative min-h-screen pt-20 flex flex-col items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0 pointer-events-none">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-4xl h-full max-h-[600px] bg-primary/20 rounded-full ember-glow"></div>
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_transparent_0%,_#1A1A1F_85%)] dark:block hidden"></div>
+</div>
+<div class="container max-w-7xl mx-auto px-6 relative z-10 py-12 text-center">
+<div class="mb-8 space-y-4">
+<h1 class="font-display font-extrabold text-6xl md:text-8xl tracking-tight text-slate-900 dark:text-white uppercase">
+                    Craft Your <span class="bg-clip-text text-transparent bg-forge-gradient">Success</span>
+</h1>
+<p class="max-w-2xl mx-auto text-lg md:text-xl text-slate-600 dark:text-slate-400 font-light leading-relaxed">
+                    Master the art of high-performance skill building with our forged-in-fire curriculum. Level up your career like a master craftsman.
+                </p>
+</div>
+<div class="relative group max-w-5xl mx-auto mb-12">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-forge-dark rounded-2xl blur opacity-25 group-hover:opacity-40 transition duration-1000 group-hover:duration-200"></div>
+<div class="relative bg-white dark:bg-anvil-black rounded-2xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800">
+<img alt="Skill Forge Hero Illustration" class="w-full h-auto hero-mask" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB81b8dUQJVYXRIpfbAQAyDbSw04GiG9A4ou-OcFUXqc5XRHRCae1_2Oo1eX_BAddfUrtXfoVpy7qRFX9395eplO-ZRLg012_7wfBmqjLH4jVrmAUj0PtLsqQaoxLtSv9MmKTLGXkynEwpdwuxN47ipcCEn9NaVlt9PkauZCgJSjRuuz4icMWGnkVJzfnTzVX2HWS5VN1LtehngG9MlCiSoJ7qMEW1ao-u_Fp-rVybX8Ymr5FV1E9KFNXsZfQVrPVBJpjmN2fKMW4IY"/>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="group relative px-8 py-4 w-full sm:w-auto overflow-hidden rounded font-display font-bold text-lg uppercase tracking-widest text-white transition-all">
+<span class="absolute inset-0 bg-forge-gradient"></span>
+<span class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></span>
+<span class="relative flex items-center justify-center gap-2">
+                        Start Forging
+                        <span class="material-icons text-xl">bolt</span>
+</span>
+</button>
+<button class="px-8 py-4 w-full sm:w-auto rounded font-display font-bold text-lg uppercase tracking-widest border-2 border-primary/40 hover:border-primary text-slate-900 dark:text-white transition-all bg-white/5 dark:bg-transparent backdrop-blur-sm group">
+<span class="flex items-center justify-center gap-2">
+                        Explore Skills
+                        <span class="material-icons text-xl group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</span>
+</button>
+</div>
+<div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-slate-200 dark:border-slate-800 pt-12">
+<div class="flex flex-col items-center">
+<span class="text-3xl font-extrabold text-slate-900 dark:text-white font-display">12k+</span>
+<span class="text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500 mt-1">Active Smiths</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="text-3xl font-extrabold text-slate-900 dark:text-white font-display">48</span>
+<span class="text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500 mt-1">Skill Paths</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="text-3xl font-extrabold text-slate-900 dark:text-white font-display">98%</span>
+<span class="text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500 mt-1">Success Rate</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="text-3xl font-extrabold text-slate-900 dark:text-white font-display">24/7</span>
+<span class="text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500 mt-1">Mentor Support</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-24 bg-gradient-to-t from-background-light dark:from-background-dark to-transparent"></div>
+</main>
+<section class="py-24 bg-white dark:bg-anvil-black relative">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row items-end justify-between mb-16 gap-6">
+<div class="max-w-xl">
+<h2 class="text-primary font-bold tracking-[0.2em] uppercase text-sm mb-4">The Forge Process</h2>
+<h3 class="text-4xl font-display font-extrabold dark:text-white">Precision Training for Modern Professionals</h3>
+</div>
+<p class="text-slate-500 dark:text-slate-400 max-w-md">
+                    Our methodology combines cognitive science with practical application, ensuring every skill you forge is durable and sharp.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-8 rounded-xl bg-slate-50 dark:bg-background-dark border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all group">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-icons">fireplace</span>
+</div>
+<h4 class="text-xl font-bold mb-4 dark:text-white">Heat Treatment</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                        Intensive theory sessions that provide the foundational knowledge required for mastery.
+                    </p>
+</div>
+<div class="p-8 rounded-xl bg-slate-50 dark:bg-background-dark border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all group">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-icons">architecture</span>
+</div>
+<h4 class="text-xl font-bold mb-4 dark:text-white">Anvil Shaping</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                        Practical projects and simulations that hammer your knowledge into applicable, real-world skills.
+                    </p>
+</div>
+<div class="p-8 rounded-xl bg-slate-50 dark:bg-background-dark border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all group">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-icons">shutter_speed</span>
+</div>
+<h4 class="text-xl font-bold mb-4 dark:text-white">Quench &amp; Temper</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                        Rigorous assessment and feedback loops that solidify your expertise and prepare you for the field.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-slate-50 dark:bg-background-dark py-12 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-2 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+<img alt="Skill Forge Icon" class="h-8 w-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEIpSveLZAEbBMEkG_mwIlH8rFMjXkBd2hJPg-IkQPpsTQC1ktKqA6pZpuek5r2f3SrLo__HyP8roW6OWbhpkF12wtBPKRHK4pK5v01m_5GB7LjSA5VFEdCU-fKsbCv6l2_l1R3YnNhNM2-6F6sDi2yHIfUAYaJPRwQhT7WpPRnyBt4RsTjf0M_g1VTBi2ooqiQ9uvFxTayVVU1dTvHrpkq0eUwgHdBiNeQR83jlxGMkhp8tQKI3AdR2Owfaq5eU74A7mAapgIOaTX"/>
+<span class="font-display font-bold uppercase tracking-tighter text-slate-900 dark:text-white">SkillForge</span>
+</div>
+<div class="flex gap-8 text-sm text-slate-500">
+<a class="hover:text-primary" href="#">Terms</a>
+<a class="hover:text-primary" href="#">Privacy</a>
+<a class="hover:text-primary" href="#">Contact</a>
+</div>
+<p class="text-sm text-slate-500">© 2024 Skill Forge. Built for Greatness.</p>
+</div>
+</footer>
+
+</body></html>
